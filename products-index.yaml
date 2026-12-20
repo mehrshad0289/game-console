@@ -1,15 +1,27 @@
 # ============================================================
 # فهرست همه‌ی کالاهای ثبت‌شده — شارژینو
 # هر وقت یک کالا اضافه شد، این‌جا یک ردیف برایش اضافه می‌شود.
-# فعلاً هیچ کالایی ثبت نشده (منتظر عکس کالاها).
 # ============================================================
 
-products: []
-# شکل هر ردیف، وقتی کالا اضافه شد:
-# - slug: sony-dualsense-black
-#   category_fa: دسته بازی
-#   folder: 03-controllers/sony-dualsense-black
-#   model_en: DualSense
-#   brand: Sony
-#   status: ثبت‌شده
-#   date: ۱۴۰۵/۰۹/۳۰
+products:
+  - slug: microsoft-xbox-360-controller-for-windows
+    category_fa: دسته بازی
+    folder: 03-controllers/microsoft-xbox-360-controller-for-windows
+    model_en: Xbox 360 Controller for Windows (Wired, PC + USB)
+    model_fa: دسته‌ی بازی سیمی ایکس‌باکس ۳۶۰ برای ویندوز — مشکی
+    brand: مایکروسافت (Microsoft)
+    variable_attribute: رنگ (Color)
+    variant_in_photo: مشکی براق
+    status: ثبت‌شده
+    date: ۱۴۰۵/۰۹/۳۰
+
+  - slug: sony-dualshock-4
+    category_fa: دسته بازی
+    folder: 03-controllers/sony-dualshock-4
+    model_en: DUALSHOCK 4 Wireless Controller
+    model_fa: دسته‌ی بی‌سیم دوال‌شاک ۴ برای پلی‌استیشن ۴ — مشکی
+    brand: سونی (Sony)
+    variable_attribute: رنگ (Color)
+    variant_in_photo: مشکی (Jet Black)
+    status: ثبت‌شده
+    date: ۱۴۰۵/۰۹/۳۰
