@@ -1,0 +1,142 @@
+# ============================================================
+# عکس‌های پیشنهادی دسته‌بندی‌های پنل شارژینو (افزودنی — ۱۴۰۵/۱۰/۰۱)
+# هدف: انتخاب مهرشاد برای فیلد «عکس دسته» / «آدرس تصویر» فرم دسته‌بندی
+# بارگذاری در پنل فقط با تأیید خود مهرشاد انجام می‌شود.
+# منبع وب: نتایج جست‌وجوی تصویر (لینک مستقیم CDN) | منبع دیجی‌کالا: گزارش عکس محصولات
+# ============================================================
+
+date: "۱۴۰۵/۱۰/۰۱"
+status: "پیشنهادی — منتظر انتخاب و تأیید مهرشاد؛ هیچ عکسی در پنل بارگذاری نشده"
+local_preview_folder: "download/category-images (خارج از مخزن، در خروجی مهرشاد)"
+
+categories:
+
+  - panel_category: کنسول خانگی
+    candidates:
+      - kind: web
+        source: PCMag
+        dimensions: "1920x1080"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/09e2d839b606.png"
+        note: "کولاژ چند کنسول (PS5، سری X، سوئیچ) — مناسب‌ترین نمای کلی"
+      - kind: web
+        source: GQ
+        dimensions: "2000x1125"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/222fa4525e66.jpg"
+        note: "بنر VS تبلیغاتی"
+      - kind: web
+        source: Eneba
+        dimensions: "1428x800"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ff959500ef70.jpg"
+        note: "بنر VS تبلیغاتی"
+      - kind: digikala
+        source: "صفحه PS5 دیجیتال dkp-20917780"
+        dimensions: "800x800"
+        url: "https://dkstatics-public.digikala.com/digikala-products/08428a4ef7ba30ad88ffe48e659e66838b5994ff_1786296596.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90"
+        note: "همان عکس کالای پنل id=۹"
+
+  - panel_category: کنسول دستی
+    candidates:
+      - kind: web
+        source: "Digital Trends"
+        dimensions: "2000x1000"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d3dd038ae2eb.jpg"
+        note: "سوئیچ در دست — نماد کلاسیک کنسول دستی"
+      - kind: web
+        source: "Tom's Guide"
+        dimensions: "5332x2993"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0332e340667.jpg"
+        note: "حجم/ابعاد خیلی بزرگ؛ پیش از آپلود کوچک شود"
+      - kind: web
+        source: "PC Gamer"
+        dimensions: "1920x1080"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5350e7b5abfd.jpg"
+        note: "استیم‌دک روی داک"
+    note: "این دسته کالای ثبت‌شده ندارد؛ عکس نماینده‌ی دیجی‌کالا ندارد"
+
+  - panel_category: دسته بازی
+    candidates:
+      - kind: web
+        source: Amazon
+        dimensions: "2560x1707"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/49508e7484d6.jpg"
+        note: "دسته شفاف سبز روی پس‌زمینه روشن"
+      - kind: web
+        source: Amazon
+        dimensions: "1920x1080"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ae7bb54e9557.jpg"
+        note: "دوال‌سنس روی پس‌زمینه تیره"
+      - kind: web
+        source: SCUF
+        dimensions: "2048x1152"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/33dfe3a1b778.png"
+        note: "دو دسته روی پس‌زمینه سفید"
+      - kind: digikala
+        source: "صفحه DualSense dkp-4033272"
+        dimensions: "800x800"
+        url: "https://dkstatics-public.digikala.com/digikala-products/4389ceb276e2a884232906d738b2d29be184ddb1_1638347322.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90"
+        note: "همان عکس کالای پنل id=۴"
+
+  - panel_category: هدست و صدا
+    candidates:
+      - kind: web
+        source: Walmart
+        dimensions: "1600x1600"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/70a10a51223f.jpeg"
+        note: "مربعی — مناسب کادر دسته"
+      - kind: web
+        source: TechRadar
+        dimensions: "2000x1125"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fdc0616ebe15.jpg"
+        note: "چند هدست در یک کادر"
+      - kind: web
+        source: "PC Gamer"
+        dimensions: "1920x1080"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/593300bd99d2.jpg"
+        note: "هدست گیمینگ مشکی با میکروفون"
+      - kind: digikala
+        source: "صفحه HyperX Cloud Stinger dkp-2060238"
+        dimensions: "800x800"
+        url: "https://dkstatics-public.digikala.com/digikala-products/113694173.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90"
+        note: "همان عکس کالای پنل id=۵"
+
+  - panel_category: بازی فیزیکی
+    candidates:
+      - kind: web
+        source: Etsy
+        dimensions: "3000x2999"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a60484aa8a02.jpg"
+        note: "پشته جعبه‌های PS5 روی پس‌زمینه زرد"
+      - kind: web
+        source: Amazon
+        dimensions: "1500x1500"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4c7b1608d978.jpg"
+        note: "کارتریج‌های سوئیچ"
+      - kind: web
+        source: GamesRadar
+        dimensions: "1920x1080"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bc3e5d2b6784.jpg"
+        note: "قفسه بازی و کنسول"
+    note: "این دسته کالای ثبت‌شده ندارد؛ عکس نماینده‌ی دیجی‌کالا ندارد"
+
+  - panel_category: لوازم جانبی
+    candidates:
+      - kind: web
+        source: Walmart
+        dimensions: "2867x2954"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ceaa461eb5e1.jpeg"
+        note: "داک شارژ جوی‌کان"
+      - kind: web
+        source: Amazon
+        dimensions: "1600x1600"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0a0ef0160566.jpg"
+        note: "ایستگاه شارژ دسته ایکس‌باکس با باتری"
+      - kind: web
+        source: 8BitDo
+        dimensions: "1601x1601"
+        url: "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/15d12cbca8b2.jpg"
+        note: "داک شارژ 8BitDo"
+      - kind: digikala
+        source: "صفحه شارژر CFI-ZDS1 dkp-4226290"
+        dimensions: "800x800"
+        url: "https://dkstatics-public.digikala.com/digikala-products/5e159286cba16b3fdc7e75f0c0d61a62cd99187f_1786296555.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90"
+        note: "همان عکس کالای پنل id=۶ — هشدار: عکس صفحه‌ی دیجی‌کالا پایه‌ی سفید با نگه‌دارنده‌ی مشکی است، نه مدل رسمی تمام‌سفید"
