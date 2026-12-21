@@ -83,3 +83,14 @@ products:
     status: ثبت‌شده
     date: ۱۴۰۵/۰۹/۳۰
     update_note: "۱۴۰۵/۰۹/۳۰ — با عکس دوم، جعبه‌ی نسخه‌ی ۵۱۲ گیگابایت سفید رباتی هم در مغازه دیده و ثبت شد و صفحه‌ی رسمی xbox.com دوباره بازبینی شد (در این بازبینی نسخه‌ی 1TB سیاه کربنی در صفحه دیده نشد)؛ داده‌های قبلی حذف نشد."
+
+  - slug: sony-playstation-5
+    category_fa: کنسول خانگی
+    folder: 01-home-consoles/sony-playstation-5
+    model_en: PlayStation 5 Digital Edition – 825GB (CFI-2116)
+    model_fa: کنسول پلی‌استیشن ۵ — نسخه‌ی دیجیتال، بدون درایو دیسک، ۸۲۵ گیگابایت
+    brand: سونی (Sony)
+    variable_attribute: نسخه (Version)
+    variant_in_photo: "نسخه‌ی دیجیتال ۸۲۵ گیگابایت (جعبه: CFI-2116) — نسخه‌ی استاندارد 1TB با درایو دیسک هنوز در عکس مغازه دیده نشده"
+    status: ثبت‌شده
+    date: ۱۴۰۵/۰۹/۳۰
