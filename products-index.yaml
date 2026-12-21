@@ -55,9 +55,10 @@ products:
     model_fa: دسته‌ی بی‌سیم دوال‌سنس برای پلی‌استیشن ۵
     brand: سونی (Sony)
     variable_attribute: رنگ (Color)
-    variant_in_photo: "مشکی + کاموفلاژ طوسی (×۲) + قرمز — نام دقیق رنگ قرمز: مشخص نیست"
+    variant_in_photo: "مشکی + کاموفلاژ طوسی (×۲) + قرمز — نام دقیق رنگ قرمز: مشخص نیست؛ عکس دوم (5857261667559870742.jpg): سفید (×۲) + خاکستری دورنگ (×۲ — نام دقیق رنگ: مشخص نیست)"
     status: ثبت‌شده
     date: ۱۴۰۵/۰۹/۳۰
+    update_note: "۱۴۰۵/۰۹/۳۰ — با عکس دوم، دو واریانت جدید (سفید و خاکستری دورنگ) به همان محصول اضافه شد؛ داده‌های قبلی دست‌نخورده ماند."
 
   - slug: nintendo-switch-oled
     category_fa: کنسول خانگی (ترکیبی)
@@ -65,7 +66,19 @@ products:
     model_en: Nintendo Switch – OLED Model (HEG-001)
     model_fa: کنسول نینتندو سوئیچ مدل OLED — ست نئون آبی/قرمز
     brand: نینتندو (Nintendo)
-    variable_attribute: رنگ (Color)
+    variable_attribute: نسخه (Version)
+    attribute_note: "برچسب ویژگی متغیر در ۱۴۰۵/۰۹/۳۰ (با ثبت Xbox Series S) از «رنگ» به «نسخه» اصلاح شد؛ مقادیر واریانت همان ست‌های رنگی قبلی‌اند و هیچ داده‌ای عوض نشد — توضیح کامل در README"
     variant_in_photo: ست نئون آبی/قرمز (داک و کنسول مشکی)
+    status: ثبت‌شده
+    date: ۱۴۰۵/۰۹/۳۰
+
+  - slug: microsoft-xbox-series-s
+    category_fa: کنسول خانگی
+    folder: 01-home-consoles/microsoft-xbox-series-s
+    model_en: Xbox Series S – 1TB (Carbon Black)
+    model_fa: کنسول ایکس‌باکس سری S — نسخه ۱ ترابایت، سیاه کربنی
+    brand: مایکروسافت (Microsoft)
+    variable_attribute: نسخه (Version)
+    variant_in_photo: ۱ ترابایت سیاه کربنی (1TB, Carbon Black)
     status: ثبت‌شده
     date: ۱۴۰۵/۰۹/۳۰
