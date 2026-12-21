@@ -25,3 +25,25 @@ products:
     variant_in_photo: مشکی (Jet Black)
     status: ثبت‌شده
     date: ۱۴۰۵/۰۹/۳۰
+
+  - slug: hyperx-cloud-stinger
+    category_fa: هدست و صدا
+    folder: 04-headsets/hyperx-cloud-stinger
+    model_en: HyperX Cloud Stinger Gaming Headset (Wired)
+    model_fa: هدست بازی هایپرایکس کلاد استینگر سیمی — مشکی (نسخه‌ی PS4)
+    brand: هایپرایکس (HyperX)
+    variable_attribute: رنگ (Color)
+    variant_in_photo: مشکی با حاشیه‌ی آبی
+    status: ثبت‌شده
+    date: ۱۴۰۵/۰۹/۳۰
+
+  - slug: sony-dualsense-charging-station
+    category_fa: لوازم جانبی
+    folder: 06-accessories/sony-dualsense-charging-station
+    model_en: DualSense Charging Station (CFI-ZDS1)
+    model_fa: شارژر ایستگاهی دسته دوال‌سنس برای پلی‌استیشن ۵
+    brand: سونی (Sony)
+    variable_attribute: رنگ (Color)
+    variant_in_photo: سفید (دورنگ)
+    status: ثبت‌شده
+    date: ۱۴۰۵/۰۹/۳۰
